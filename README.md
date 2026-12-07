@@ -65,6 +65,12 @@ Yes, lyrics come with the file. Separate bot for lyrics search — @text_pesni_r
 No. SunoMP3 is an independent tool. It works with public track links and does not
 bypass Suno limits, does not ask for your account credentials.
 
+
+## About the developer
+
+The bot was built and documented in public. The creator wrote a post about it
+(Russian): [«Как я за сутки сделал бота для Suno и что из этого вышло»](https://dtf.ru/id3559988/5389163-sozdanie-telegram-bota-dlya-suno).
+
 ## Keywords
 
 suno downloader, download suno song, suno to mp3, suno mp3 320, suno wav,
