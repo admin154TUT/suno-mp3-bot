@@ -73,6 +73,12 @@ bypass Suno limits, does not ask for your account credentials.
 The bot was built and documented in public. The creator wrote a post about it
 (Russian): [«Как я за сутки сделал бота для Suno и что из этого вышло»](https://dtf.ru/id3559988/5389163-sozdanie-telegram-bota-dlya-suno).
 
+## Articles (RU)
+
+- [Скачать музыку ботом в Telegram: пять вариантов](https://dtf.ru/id3559988/5460027-skachat-muzyku-v-telegram)
+- [То же на vc.ru](https://vc.ru/id6169184/3305756-skachat-muzyku-botom-v-telegram-pyat-variantov-kotorye-realno-rabotayut)
+- [Сделал 12 ботов для музыки в Telegram](https://dtf.ru/id3559988/5460031-boti-dlya-muzyki-v-telegram)
+
 ## Keywords
 
 suno downloader, download suno song, suno to mp3, suno mp3 320, suno wav,
