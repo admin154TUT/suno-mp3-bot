@@ -5,10 +5,12 @@
 **SunoMP3** is a Telegram bot that downloads tracks from **Suno AI** by link.
 Send a link like `https://suno.com/s/…` and get **MP3 320 kbps** with cover art and
 ID3 tags in 10–30 seconds. Also returns uncompressed **WAV**, **song lyrics** and a
-**vertical 1080×1920 video** for Reels/Shorts. Free 3 tracks per day, no registration,
+**vertical 1080×1920 video** for Reels/Shorts. Free 10 tracks per day, no registration,
 no browser extension.
 
 **Bot:** [@sunoMP3bot](https://t.me/sunoMP3bot?start=s_gh) · **Site:** https://admin154tut.github.io/
+
+[![Listed on Grambots](https://www.grambots.com/badge-light.svg)](https://www.grambots.com/ru/bots/sunomp3bot)
 
 ---
  
