@@ -432,7 +432,7 @@ Works on phone and desktop; nothing to install.
 - [@tiktok_video_save_robot](https://t.me/tiktok_video_save_robot?start=s_gh_readme) — TikTok video without watermark, 20/day
 - [@threads_video_robot](https://t.me/threads_video_robot?start=s_gh_readme) — Threads video by post link
 
-**Расширенный FAQ (RU):** [FAQ-RU.md](FAQ-RU.md)
+**FAQ (RU):** [FAQ-RU.md](FAQ-RU.md) — 50 вопросов и ответов.
 
 ## FAQ
 
