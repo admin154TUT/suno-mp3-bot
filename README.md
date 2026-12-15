@@ -3,12 +3,12 @@
 [![Telegram bot](https://img.shields.io/badge/Telegram-@sunoMP3bot-2CA5E0?logo=telegram)](https://t.me/sunoMP3bot?start=s_gh)
 
 **SunoMP3** is a Telegram bot that downloads tracks from **Suno AI** by link.
-Send a link like `https://suno.com/s/…` and get **MP3 320 kbps** with cover art and
+Send a link like `https://suno.com/s/…` and get **MP3** with cover art and
 ID3 tags in 10–30 seconds. Also returns uncompressed **WAV**, **song lyrics** and a
 **vertical 1080×1920 video** for Reels/Shorts. Free 10 tracks per day, no registration,
 no browser extension.
 
-**Bot:** [@sunoMP3bot](https://t.me/sunoMP3bot?start=s_gh) · **Site:** https://admin154tut.github.io/
+**Bot:** [@sunoMP3bot](https://t.me/sunoMP3bot?start=s_gh) · **Site:** https://sunomp3.net/
 
 [![Listed on Grambots](https://www.grambots.com/badge-light.svg)](https://www.grambots.com/ru/bots/sunomp3bot)
 
@@ -26,7 +26,7 @@ Works on phone and desktop; nothing to install.
 
 | Format | What it is | Why |
 |---|---|---|
-| MP3 320 | audio with cover art and ID3 tags | listening, sharing |
+| MP3 | audio with cover art and ID3 tags | listening, sharing |
 | WAV 44.1/16 | uncompressed | editing, mastering |
 | TXT | song lyrics | subtitles, karaoke |
 | MP4 1080×1920 | vertical video | Reels, Shorts |
@@ -41,15 +41,14 @@ Works on phone and desktop; nothing to install.
 - [@UbratVokalBot](https://t.me/UbratVokalBot?start=s_gh) — remove vocals, instrumental
 - [@track_from_video_bot](https://t.me/track_from_video_bot?start=s_gh) — music from video
 - [@SunoPromptHelperBot](https://t.me/SunoPromptHelperBot?start=s_gh) — prompt and style of a track
-- [@AIMusicCatalogBot](https://t.me/AIMusicCatalogBot?start=s_gh) — song translation
-- [@mp3_suno_bot](https://t.me/mp3_suno_bot?start=s_gh) — AI song by link
-- [@suno_download_bot](https://t.me/suno_download_bot?start=s_gh) — music from AI generators
-- [@AlexCHATGPTrobot](https://t.me/AlexCHATGPTrobot?start=s_gh) — AI assistant in Telegram
+- [@suno_download_bot](https://t.me/suno_download_bot?start=s_gh) — music from AI generators (Suno and Udio)
+- [@tiktok_video_save_robot](https://t.me/tiktok_video_save_robot?start=s_gh) — TikTok video without watermark, 20/day
+- [@threads_video_robot](https://t.me/threads_video_robot?start=s_gh) — Threads video by post link
 
 ## FAQ
 
 **Is it free?**
-Yes. Free limit — 3 tracks per day. No registration.
+Yes. SunoMP3: 10 tracks per day. @tiktok_video_save_robot: 20 videos per day. No registration.
 
 **Do I need an extension?**
 No. Everything happens in Telegram: send a link, get a file.
@@ -81,5 +80,5 @@ The bot was built and documented in public. The creator wrote a post about it
 
 ## Keywords
 
-suno downloader, download suno song, suno to mp3, suno mp3 320, suno wav,
+suno downloader, download suno song, suno to mp3, suno mp3, suno wav, tiktok video without watermark,
 telegram bot suno, скачать трек из suno, suno mp3 скачать, suno download bot
