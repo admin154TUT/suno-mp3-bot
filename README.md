@@ -1,26 +1,12 @@
-# SunoMP3 — download Suno AI tracks to MP3 in Telegram
+# SunoMP3 — скачать трек из Suno в MP3 в Telegram
 
-[![Telegram bot](https://img.shields.io/badge/Telegram-@sunoMP3bot-2CA5E0?logo=telegram)](https://t.me/sunoMP3bot?start=s_gh)
+[![Telegram bot](https://img.shields.io/badge/Telegram-@sunoMP3bot-2CA5E0?logo=telegram)](https://t.me/sunoMP3bot?start=s_gh_readme)
 
 > **Repository scope / Объём репозитория:** documentation only; the bot's source code is not public. Документация; исходный код бота не публикуется.
 >
 > **Author and owner / Автор и владелец:** SunoMP3 project. Contact / связь: https://sunomp3.net/o-proekte.html
 >
 > Independent project. Not affiliated with Suno AI.
-
-
-**SunoMP3** is a Telegram bot that downloads tracks from **Suno AI** by link.
-Send a link like `https://suno.com/s/…` and get **MP3** with cover art and
-ID3 tags in 10–30 seconds. Also offers **WAV** via the WAV button, **song lyrics** and a
-**vertical video** for Reels/Shorts (720p by default). Free 10 tracks per day, no registration,
-no browser extension.
-
-**Bot:** [@sunoMP3bot](https://t.me/sunoMP3bot?start=s_gh) · **Guide (RU):** https://sunomp3.net/bot-suno-mp3.html · **Site:** https://sunomp3.net/
-
-[![Listed on Grambots](https://www.grambots.com/badge-light.svg)](https://www.grambots.com/ru/bots/sunomp3bot)
-
----
- 
 
 ## По-русски: скачать трек из Suno
 
@@ -400,10 +386,25 @@ WAV без сжатия; размер зависит от длины трека.
 
 В старте бывает предложение: +2 скачивания за подписку на канал; подписка не обязательна.
 
+
+
+**SunoMP3** is a Telegram bot that downloads tracks from **Suno AI** by link.
+Send a link like `https://suno.com/s/…` and get **MP3** with cover art and
+ID3 tags in 10–30 seconds. Also offers **WAV** via the WAV button, **song lyrics** and a
+**vertical video** for Reels/Shorts (720p by default). Free 10 tracks per day, no registration,
+no browser extension.
+
+**Bot:** [@sunoMP3bot](https://t.me/sunoMP3bot?start=s_gh_readme) · **Guide (RU):** https://sunomp3.net/bot-suno-mp3.html · **Site:** https://sunomp3.net/
+
+[![Listed on Grambots](https://www.grambots.com/badge-light.svg)](https://www.grambots.com/ru/bots/sunomp3bot)
+
+---
+ 
+
 ## How to download a Suno track
 
 1. Open the track on Suno → «Share» → «Copy link».
-2. Send the link to [@sunoMP3bot](https://t.me/sunoMP3bot?start=s_gh).
+2. Send the link to [@sunoMP3bot](https://t.me/sunoMP3bot?start=s_gh_readme).
 3. Get the file in chat — usually 10–30 seconds.
 
 Works on phone and desktop; nothing to install.
@@ -419,17 +420,17 @@ Works on phone and desktop; nothing to install.
 
 ## Other bots in the network
 
-- [@SunoWavBot](https://t.me/SunoWavBot?start=s_gh) — WAV without compression
-- [@text_pesni_robot](https://t.me/text_pesni_robot?start=s_gh) — find lyrics by title, link or a line
-- [@ai_pesnya_bot](https://t.me/ai_pesnya_bot?start=s_gh) — song lyrics by a line
-- [@perevod_robot_bot](https://t.me/perevod_robot_bot?start=s_gh) — translator: text, photo, songs
-- [@SunoTextBot](https://t.me/SunoTextBot?start=s_gh) — cut a song
-- [@UbratVokalBot](https://t.me/UbratVokalBot?start=s_gh) — remove vocals, instrumental
-- [@track_from_video_bot](https://t.me/track_from_video_bot?start=s_gh) — music from video
-- [@SunoPromptHelperBot](https://t.me/SunoPromptHelperBot?start=s_gh) — prompt and style of a track
-- [@suno_download_bot](https://t.me/suno_download_bot?start=s_gh) — music from AI generators (Suno and Udio)
-- [@tiktok_video_save_robot](https://t.me/tiktok_video_save_robot?start=s_gh) — TikTok video without watermark, 20/day
-- [@threads_video_robot](https://t.me/threads_video_robot?start=s_gh) — Threads video by post link
+- [@SunoWavBot](https://t.me/SunoWavBot?start=s_gh_readme) — WAV without compression
+- [@text_pesni_robot](https://t.me/text_pesni_robot?start=s_gh_readme) — find lyrics by title, link or a line
+- [@ai_pesnya_bot](https://t.me/ai_pesnya_bot?start=s_gh_readme) — song lyrics by a line
+- [@perevod_robot_bot](https://t.me/perevod_robot_bot?start=s_gh_readme) — translator: text, photo, songs
+- [@SunoTextBot](https://t.me/SunoTextBot?start=s_gh_readme) — cut a song
+- [@UbratVokalBot](https://t.me/UbratVokalBot?start=s_gh_readme) — remove vocals, instrumental
+- [@track_from_video_bot](https://t.me/track_from_video_bot?start=s_gh_readme) — music from video
+- [@SunoPromptHelperBot](https://t.me/SunoPromptHelperBot?start=s_gh_readme) — prompt and style of a track
+- [@suno_download_bot](https://t.me/suno_download_bot?start=s_gh_readme) — music from AI generators (Suno and Udio)
+- [@tiktok_video_save_robot](https://t.me/tiktok_video_save_robot?start=s_gh_readme) — TikTok video without watermark, 20/day
+- [@threads_video_robot](https://t.me/threads_video_robot?start=s_gh_readme) — Threads video by post link
 
 **Расширенный FAQ (RU):** [FAQ-RU.md](FAQ-RU.md)
 
