@@ -2,6 +2,13 @@
 
 [![Telegram bot](https://img.shields.io/badge/Telegram-@sunoMP3bot-2CA5E0?logo=telegram)](https://t.me/sunoMP3bot?start=s_gh)
 
+> **Repository scope / Объём репозитория:** documentation only; the bot's source code is not public. Документация; исходный код бота не публикуется.
+>
+> **Author and owner / Автор и владелец:** SunoMP3 project. Contact / связь: https://sunomp3.net/o-proekte.html
+>
+> Independent project. Not affiliated with Suno AI.
+
+
 **SunoMP3** is a Telegram bot that downloads tracks from **Suno AI** by link.
 Send a link like `https://suno.com/s/…` and get **MP3** with cover art and
 ID3 tags in 10–30 seconds. Also offers **WAV** via the WAV button, **song lyrics** and a
