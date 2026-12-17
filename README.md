@@ -1,4 +1,4 @@
-# SunoMP3 — скачать трек из Suno в MP3 в Telegram
+# Suno | Скачать музыку в Telegram — @sunoMP3bot
 
 [![Telegram bot](https://img.shields.io/badge/Telegram-@sunoMP3bot-2CA5E0?logo=telegram)](https://t.me/sunoMP3bot?start=s_gh_readme)
 
