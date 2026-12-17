@@ -1,5 +1,5 @@
 
-# Скачать трек из Suno — частые формулировки (RU)
+# Suno | Скачать музыку в Telegram — частые формулировки (RU)
 
 **Бот:** [@sunoMP3bot](https://t.me/sunoMP3bot?start=s_gh_faq) — **Suno | Скачать музыку в Telegram** · **Страница:** https://sunomp3.net/bot-suno-mp3.html
 
